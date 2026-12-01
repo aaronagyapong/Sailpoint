@@ -1,5 +1,8 @@
 # Identity Sources & Identity Profiles
 
+![Identity Profile mockup](../mockups/identity-profile-mockup.svg)
+*Simulated UI — illustrative mockup, not a live tenant screenshot.*
+
 ## Sources
 
 | Source | Type | Role |

@@ -1,5 +1,8 @@
 # Lifecycle States & Provisioning Rules
 
+![Lifecycle States mockup](../mockups/lifecycle-states-mockup.svg)
+*Simulated UI — illustrative mockup, not a live tenant screenshot.*
+
 ## States
 
 | State | Meaning | Account effect |

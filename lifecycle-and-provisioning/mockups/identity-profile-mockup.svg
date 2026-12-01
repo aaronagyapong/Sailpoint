@@ -1,0 +1,78 @@
+<svg viewBox="0 0 900 560" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="560" fill="#f8fafc"/>
+  <rect x="12" y="12" width="876" height="536" rx="10" fill="#ffffff" filter="url(#shadow)"/>
+
+  <!-- Top bar -->
+  <rect x="12" y="12" width="876" height="52" rx="10" fill="#0f1b33"/>
+  <rect x="12" y="44" width="876" height="20" fill="#0f1b33"/>
+  <text x="34" y="44" fill="#ffffff" font-size="16" font-weight="bold">Identity Security Cloud</text>
+  <rect x="742" y="24" width="122" height="22" rx="11" fill="#fde68a"/>
+  <text x="803" y="39" fill="#78350f" font-size="11" font-weight="bold" text-anchor="middle">SIMULATED UI</text>
+
+  <!-- Sidebar -->
+  <rect x="12" y="64" width="180" height="484" fill="#f1f5f9"/>
+  <text x="32" y="98" fill="#94a3b8" font-size="11" font-weight="bold">ADMINISTRATION</text>
+  <text x="32" y="130" fill="#475569" font-size="13">Identities</text>
+  <rect x="12" y="150" width="180" height="34" fill="#e0e7ff"/>
+  <rect x="12" y="150" width="4" height="34" fill="#2563eb"/>
+  <text x="32" y="172" fill="#1e3a8a" font-size="13" font-weight="bold">Identity Profiles</text>
+  <text x="32" y="206" fill="#475569" font-size="13">Access Profiles</text>
+  <text x="32" y="242" fill="#475569" font-size="13">Lifecycle States</text>
+  <text x="32" y="278" fill="#475569" font-size="13">Workflows</text>
+  <text x="32" y="314" fill="#475569" font-size="13">Sources</text>
+
+  <!-- Main content -->
+  <text x="220" y="104" fill="#0f172a" font-size="20" font-weight="bold">Employee Identity Profile</text>
+  <text x="220" y="128" fill="#64748b" font-size="13">Authoritative Source: HRMS</text>
+
+  <rect x="740" y="90" width="120" height="30" rx="6" fill="#2563eb"/>
+  <text x="800" y="110" fill="#ffffff" font-size="12" font-weight="bold" text-anchor="middle">Edit Mapping</text>
+
+  <!-- Table -->
+  <rect x="220" y="156" width="640" height="34" fill="#f8fafc"/>
+  <line x1="220" y1="190" x2="860" y2="190" stroke="#e2e8f0"/>
+  <text x="236" y="177" fill="#334155" font-size="12" font-weight="bold">IDENTITY ATTRIBUTE</text>
+  <text x="536" y="177" fill="#334155" font-size="12" font-weight="bold">SOURCE FIELD</text>
+
+  <g font-size="13" fill="#1e293b">
+    <text x="236" y="212">employeeId</text>
+    <text x="536" y="212" fill="#475569">source.EmployeeID</text>
+    <line x1="220" y1="224" x2="860" y2="224" stroke="#f1f5f9"/>
+
+    <text x="236" y="246">firstName / lastName</text>
+    <text x="536" y="246" fill="#475569">source.FirstName / source.LastName</text>
+    <line x1="220" y1="258" x2="860" y2="258" stroke="#f1f5f9"/>
+
+    <text x="236" y="280">email</text>
+    <text x="536" y="280" fill="#475569">source.WorkEmail</text>
+    <line x1="220" y1="292" x2="860" y2="292" stroke="#f1f5f9"/>
+
+    <text x="236" y="314">department</text>
+    <text x="536" y="314" fill="#475569">source.Department</text>
+    <line x1="220" y1="326" x2="860" y2="326" stroke="#f1f5f9"/>
+
+    <text x="236" y="348">jobTitle</text>
+    <text x="536" y="348" fill="#475569">source.JobTitle</text>
+    <line x1="220" y1="360" x2="860" y2="360" stroke="#f1f5f9"/>
+
+    <text x="236" y="382">managerEmployeeId</text>
+    <text x="536" y="382" fill="#475569">source.ManagerID</text>
+    <line x1="220" y1="394" x2="860" y2="394" stroke="#f1f5f9"/>
+
+    <text x="236" y="416">employmentStatus</text>
+    <text x="536" y="416" fill="#475569">source.EmploymentStatus</text>
+    <line x1="220" y1="428" x2="860" y2="428" stroke="#f1f5f9"/>
+  </g>
+
+  <rect x="220" y="450" width="640" height="56" rx="6" fill="#eff6ff" stroke="#bfdbfe"/>
+  <text x="240" y="473" fill="#1e3a8a" font-size="12" font-weight="bold">Lifecycle state attribute</text>
+  <text x="240" y="492" fill="#1e40af" font-size="12">Derived from employmentStatus + hireDate + terminationDate</text>
+
+  <text x="220" y="532" fill="#94a3b8" font-size="11">Simulated UI — illustrative mockup, not a live tenant screenshot.</text>
+</svg>

@@ -1,0 +1,100 @@
+<svg viewBox="0 0 900 700" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <filter id="shadow4" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="6" refY="3" orient="auto">
+      <path d="M0,0 L6,3 L0,6 Z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <rect width="900" height="700" fill="#f8fafc"/>
+  <rect x="12" y="12" width="876" height="676" rx="10" fill="#ffffff" filter="url(#shadow4)"/>
+
+  <!-- Top bar -->
+  <rect x="12" y="12" width="876" height="52" rx="10" fill="#0f1b33"/>
+  <rect x="12" y="44" width="876" height="20" fill="#0f1b33"/>
+  <text x="34" y="44" fill="#ffffff" font-size="16" font-weight="bold">Identity Security Cloud</text>
+  <rect x="742" y="24" width="122" height="22" rx="11" fill="#fde68a"/>
+  <text x="803" y="39" fill="#78350f" font-size="11" font-weight="bold" text-anchor="middle">SIMULATED UI</text>
+
+  <!-- Sidebar -->
+  <rect x="12" y="64" width="180" height="624" fill="#f1f5f9"/>
+  <text x="32" y="98" fill="#94a3b8" font-size="11" font-weight="bold">ADMINISTRATION</text>
+  <text x="32" y="130" fill="#475569" font-size="13">Identities</text>
+  <text x="32" y="166" fill="#475569" font-size="13">Identity Profiles</text>
+  <text x="32" y="202" fill="#475569" font-size="13">Access Profiles</text>
+  <text x="32" y="238" fill="#475569" font-size="13">Lifecycle States</text>
+  <rect x="12" y="258" width="180" height="34" fill="#e0e7ff"/>
+  <rect x="12" y="258" width="4" height="34" fill="#2563eb"/>
+  <text x="32" y="280" fill="#1e3a8a" font-size="13" font-weight="bold">Workflows</text>
+  <text x="32" y="314" fill="#475569" font-size="13">Sources</text>
+
+  <!-- Canvas header -->
+  <text x="220" y="100" fill="#0f172a" font-size="18" font-weight="bold">JML - Joiner - Birthright Provisioning</text>
+  <text x="220" y="118" fill="#64748b" font-size="12">Workflow canvas (read-only preview)</text>
+
+  <!-- Trigger node -->
+  <rect x="330" y="130" width="300" height="54" rx="8" fill="#ede9fe" stroke="#c4b5fd"/>
+  <circle cx="356" cy="157" r="10" fill="#7c3aed"/>
+  <text x="356" y="161" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="bold">T</text>
+  <text x="378" y="152" fill="#4c1d95" font-size="12" font-weight="bold">TRIGGER</text>
+  <text x="378" y="169" fill="#4c1d95" font-size="12">lifecycleState: Prehire → Active</text>
+
+  <line x1="480" y1="184" x2="480" y2="216" stroke="#94a3b8" marker-end="url(#arrow)"/>
+
+  <!-- Step 1 -->
+  <rect x="330" y="216" width="300" height="54" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <circle cx="356" cy="243" r="10" fill="#2563eb"/>
+  <text x="356" y="247" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="bold">1</text>
+  <text x="378" y="238" fill="#1e3a8a" font-size="12" font-weight="bold">Resolve birthright access profiles</text>
+  <text x="378" y="255" fill="#1e40af" font-size="11">input: jobTitle, department</text>
+
+  <line x1="480" y1="270" x2="480" y2="302" stroke="#94a3b8" marker-end="url(#arrow)"/>
+  <!-- branch to Epic -->
+  <line x1="630" y1="243" x2="700" y2="302" stroke="#94a3b8" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <text x="636" y="285" fill="#94a3b8" font-size="10" font-style="italic">if clinical role</text>
+
+  <!-- Step 2: AD -->
+  <rect x="330" y="302" width="300" height="54" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <circle cx="356" cy="329" r="10" fill="#2563eb"/>
+  <text x="356" y="333" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="bold">2</text>
+  <text x="378" y="324" fill="#1e3a8a" font-size="12" font-weight="bold">Provision account</text>
+  <text x="378" y="341" fill="#1e40af" font-size="11">target: Active Directory (+ groups)</text>
+
+  <!-- Branch node: Epic -->
+  <rect x="660" y="302" width="200" height="54" rx="8" fill="#f0fdf4" stroke="#bbf7d0"/>
+  <circle cx="682" cy="329" r="10" fill="#16a34a"/>
+  <text x="682" y="333" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="bold">2b</text>
+  <text x="702" y="324" fill="#14532d" font-size="12" font-weight="bold">Provision Epic</text>
+  <text x="702" y="341" fill="#166534" font-size="11">conditional</text>
+
+  <line x1="480" y1="356" x2="480" y2="388" stroke="#94a3b8" marker-end="url(#arrow)"/>
+
+  <!-- Step 3: SCIM -->
+  <rect x="330" y="388" width="300" height="54" rx="8" fill="#eff6ff" stroke="#bfdbfe"/>
+  <circle cx="356" cy="415" r="10" fill="#2563eb"/>
+  <text x="356" y="419" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="bold">3</text>
+  <text x="378" y="410" fill="#1e3a8a" font-size="12" font-weight="bold">SCIM create account</text>
+  <text x="378" y="427" fill="#1e40af" font-size="11">target: Downstream SaaS App</text>
+
+  <line x1="480" y1="442" x2="480" y2="474" stroke="#94a3b8" marker-end="url(#arrow)"/>
+
+  <!-- Step 4: Email -->
+  <rect x="330" y="474" width="300" height="54" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+  <circle cx="356" cy="501" r="10" fill="#d97706"/>
+  <text x="356" y="505" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="bold">4</text>
+  <text x="378" y="496" fill="#78350f" font-size="12" font-weight="bold">Send email</text>
+  <text x="378" y="513" fill="#92400e" font-size="11">template: welcome_and_access_summary → new hire</text>
+
+  <line x1="480" y1="528" x2="480" y2="560" stroke="#94a3b8" marker-end="url(#arrow)"/>
+
+  <!-- Step 5: Notify -->
+  <rect x="330" y="560" width="300" height="54" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+  <circle cx="356" cy="587" r="10" fill="#d97706"/>
+  <text x="356" y="591" fill="#ffffff" font-size="12" text-anchor="middle" font-weight="bold">5</text>
+  <text x="378" y="582" fill="#78350f" font-size="12" font-weight="bold">Send notification</text>
+  <text x="378" y="599" fill="#92400e" font-size="11">template: provisioning_complete → manager</text>
+
+  <text x="220" y="668" fill="#94a3b8" font-size="11">Simulated UI — illustrative mockup, not a live tenant screenshot.</text>
+</svg>
