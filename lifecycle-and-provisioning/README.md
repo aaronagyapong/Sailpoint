@@ -34,6 +34,7 @@ Worked examples throughout this lab use the same fictional identities as the [OK
 - [`design/`](./design) — detailed design docs per component
 - [`artifacts/`](./artifacts) — illustrative configuration artifacts (identity profile, access profile, lifecycle states, workflow definition)
 - Simulated UI mockups live at the repo root (see below)
+- [`../jml-automation-lab/`](../jml-automation-lab) — runnable version of the three JML workflows below, against a local mock of the ISC API (`./run_lab.sh`, no tenant needed)
 
 > **Note:** files under `artifacts/` are representative configuration designs written to match ISC's object model, for planning and review purposes — they are not exports from a live tenant.
 
