@@ -1,0 +1,25 @@
+{
+  "_comment": "Illustrative workflow design — see design/05-workflow-automation.md. Not exported from a live tenant.",
+  "name": "JML - Mover - Role Re-evaluation",
+  "trigger": {
+    "type": "IdentityAttributeChanged",
+    "attribute": ["department", "jobTitle"],
+    "condition": "lifecycleState = 'Active'"
+  },
+  "steps": [
+    { "step": "recomputeTargetRoleSet", "input": "jobTitle, department" },
+    { "step": "diffAgainstCurrentAccess" },
+    { "step": "provisionAdditions", "immediate": true },
+    {
+      "step": "confirmBeforeRevoke",
+      "scope": "sensitive_or_requestable_removals",
+      "approver": "newManager"
+    },
+    { "step": "revokeRemainingRemovals" },
+    { "step": "logAuditEvent", "eventType": "mover_access_diff" }
+  ],
+  "errorHandling": {
+    "retry": { "maxAttempts": 3, "backoff": "exponential" },
+    "onFailureAfterRetries": "raiseExceptionItem(assignedTo='IT Security')"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "_comment": "Illustrative workflow design — see design/05-workflow-automation.md. Not exported from a live tenant.",
+  "name": "JML - Leaver - Deprovisioning",
+  "trigger": {
+    "type": "IdentityAttributeChanged",
+    "attribute": "lifecycleState",
+    "to": "Terminated"
+  },
+  "steps": [
+    { "step": "disableAccount", "target": "ActiveDirectory" },
+    { "step": "disableAccount", "target": "Epic" },
+    { "step": "scimDisableAccount", "target": "DownstreamSaaSApp" },
+    { "step": "removeAccessProfiles", "scope": "non-retained" },
+    {
+      "step": "scheduleAccountDeletion",
+      "delayDays": 30,
+      "skipDelayIf": "terminationReason = 'for_cause'",
+      "onSkip": "revokeSessionsImmediately"
+    },
+    { "step": "sendNotification", "template": "termination_processed", "to": ["manager", "itSecurity"] },
+    { "step": "logAuditEvent", "eventType": "termination_deprovisioning" }
+  ],
+  "errorHandling": {
+    "retry": { "maxAttempts": 3, "backoff": "exponential" },
+    "onFailureAfterRetries": "raiseExceptionItem(assignedTo='IT Security')"
+  }
+}

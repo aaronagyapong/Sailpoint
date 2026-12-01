@@ -1,0 +1,22 @@
+{
+  "_comment": "Illustrative workflow design — see design/05-workflow-automation.md. Not exported from a live tenant.",
+  "name": "JML - Joiner - Birthright Provisioning",
+  "trigger": {
+    "type": "IdentityAttributeChanged",
+    "attribute": "lifecycleState",
+    "from": "Prehire",
+    "to": "Active"
+  },
+  "steps": [
+    { "step": "resolveBirthrightAccessProfiles", "input": "jobTitle, department" },
+    { "step": "provisionAccount", "target": "ActiveDirectory", "includesGroups": true },
+    { "step": "provisionAccount", "target": "Epic", "condition": "role requires clinical access" },
+    { "step": "scimCreateAccount", "target": "DownstreamSaaSApp" },
+    { "step": "sendEmail", "template": "welcome_and_access_summary", "to": "newHire" },
+    { "step": "sendNotification", "template": "provisioning_complete", "to": "manager" }
+  ],
+  "errorHandling": {
+    "retry": { "maxAttempts": 3, "backoff": "exponential" },
+    "onFailureAfterRetries": "raiseExceptionItem(assignedTo='IT Security')"
+  }
+}

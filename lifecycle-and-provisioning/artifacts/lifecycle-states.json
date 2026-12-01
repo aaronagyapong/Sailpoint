@@ -1,0 +1,39 @@
+{
+  "_comment": "Illustrative lifecycle state design — see design/03-lifecycle-states-and-provisioning.md. Not exported from a live tenant.",
+  "lifecycleStates": [
+    {
+      "name": "Prehire",
+      "technicalName": "prehire",
+      "identityState": "INACTIVE_SHORT_TERM",
+      "accountAction": "none",
+      "entryCondition": "hireDate is in the future"
+    },
+    {
+      "name": "Active",
+      "technicalName": "active",
+      "identityState": "ACTIVE",
+      "accountAction": "enable",
+      "entryCondition": "hireDate reached AND employmentStatus = 'Active'"
+    },
+    {
+      "name": "LeaveOfAbsence",
+      "technicalName": "loa",
+      "identityState": "INACTIVE_SHORT_TERM",
+      "accountAction": "disable",
+      "accessRetention": "retain existing access profile assignments",
+      "entryCondition": "employmentStatus = 'LOA'"
+    },
+    {
+      "name": "Terminated",
+      "technicalName": "terminated",
+      "identityState": "INACTIVE_LONG_TERM",
+      "accountAction": "disable_immediately",
+      "scheduledAction": {
+        "action": "delete",
+        "delayDays": 30,
+        "skipDelayIf": "terminationReason = 'for_cause'"
+      },
+      "entryCondition": "terminationDate reached"
+    }
+  ]
+}

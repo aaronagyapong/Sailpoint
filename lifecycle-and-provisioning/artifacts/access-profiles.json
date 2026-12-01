@@ -1,0 +1,35 @@
+[
+  {
+    "_comment": "Illustrative access profile design — see design/02-access-model.md. Not exported from a live tenant.",
+    "name": "Epic - RN Clinical Access",
+    "description": "Birthright clinical access for the Registered Nurse job code: Epic security templates for patient charting and medication administration.",
+    "source": "Epic",
+    "entitlements": [
+      "EPIC_TEMPLATE_RN_CLINICAL",
+      "EPIC_TEMPLATE_MED_ADMIN"
+    ],
+    "requestable": false,
+    "owner": "Clinical Informatics"
+  },
+  {
+    "name": "AD - Nursing Staff Group",
+    "description": "Birthright Active Directory group membership for nursing staff (shared drives, nursing intranet, scheduling SSO).",
+    "source": "Active Directory",
+    "entitlements": [
+      "GRP-Nursing-Staff",
+      "GRP-Clinical-Intranet"
+    ],
+    "requestable": false,
+    "owner": "IT Identity Team"
+  },
+  {
+    "name": "Epic - Elevated Clinical Admin",
+    "description": "Elevated Epic access for charge nurses and clinical leads. Not birthright — requires manager + app-owner approval.",
+    "source": "Epic",
+    "entitlements": [
+      "EPIC_TEMPLATE_CHARGE_NURSE_ADMIN"
+    ],
+    "requestable": true,
+    "owner": "Clinical Informatics"
+  }
+]

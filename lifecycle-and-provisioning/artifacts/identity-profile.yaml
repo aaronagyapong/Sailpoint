@@ -1,0 +1,37 @@
+# Illustrative identity profile design for Identity Security Cloud.
+# Represents the attribute mapping described in design/01-identity-sources-and-profiles.md.
+# Written to match ISC's object model for planning/review purposes — not exported from a live tenant.
+
+identityProfile:
+  name: "Employee Identity Profile"
+  authoritativeSource: "HRMS"
+  description: >
+    Authoritative identity profile sourced from HR. Drives identity attributes,
+    lifecycle state evaluation, and downstream role/access-profile assignment.
+  identityAttributeMappings:
+    employeeId: "source.EmployeeID"
+    firstName: "source.FirstName"
+    lastName: "source.LastName"
+    displayName: "Concat(firstName, ' ', lastName)"
+    email: "source.WorkEmail"
+    department: "source.Department"
+    jobTitle: "source.JobTitle"
+    managerEmployeeId: "source.ManagerID"
+    employeeType: "source.EmployeeType"
+    hireDate: "source.HireDate"
+    terminationDate: "source.TerminationDate"
+    employmentStatus: "source.EmploymentStatus"
+  correlationRules:
+    - targetSource: "Active Directory"
+      matchOn: "employeeId -> employeeID"
+      fallback: "email -> mail (normalized, case-insensitive)"
+    - targetSource: "Epic"
+      matchOn: "employeeId -> EMP_ID"
+    - targetSource: "Downstream SaaS App"
+      matchOn: "email -> userName (SCIM)"
+  lifecycleStateSource:
+    derivedFrom:
+      - "employmentStatus"
+      - "hireDate"
+      - "terminationDate"
+    note: "Computed by the lifecycle state engine, not copied directly from a single field."
