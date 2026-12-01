@@ -19,8 +19,8 @@
   <rect x="12" y="64" width="180" height="484" fill="#f1f5f9"/>
   <text x="32" y="98" fill="#94a3b8" font-size="11" font-weight="bold">ADMINISTRATION</text>
   <text x="32" y="130" fill="#475569" font-size="13">Identities</text>
-  <rect x="12" y="150" width="180" height="34" fill="#e0e7ff"/>
-  <rect x="12" y="150" width="4" height="34" fill="#2563eb"/>
+  <rect x="12" y="150" width="180" height="34" fill="#fce7f3"/>
+  <rect x="12" y="150" width="4" height="34" fill="#db2777"/>
   <text x="32" y="172" fill="#1e3a8a" font-size="13" font-weight="bold">Identity Profiles</text>
   <text x="32" y="206" fill="#475569" font-size="13">Access Profiles</text>
   <text x="32" y="242" fill="#475569" font-size="13">Lifecycle States</text>
@@ -31,7 +31,7 @@
   <text x="220" y="104" fill="#0f172a" font-size="20" font-weight="bold">Employee Identity Profile</text>
   <text x="220" y="128" fill="#64748b" font-size="13">Authoritative Source: HRMS</text>
 
-  <rect x="740" y="90" width="120" height="30" rx="6" fill="#2563eb"/>
+  <rect x="740" y="90" width="120" height="30" rx="6" fill="#db2777"/>
   <text x="800" y="110" fill="#ffffff" font-size="12" font-weight="bold" text-anchor="middle">Edit Mapping</text>
 
   <!-- Example identity banner -->

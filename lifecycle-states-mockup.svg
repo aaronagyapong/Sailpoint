@@ -21,8 +21,8 @@
   <text x="32" y="130" fill="#475569" font-size="13">Identities</text>
   <text x="32" y="166" fill="#475569" font-size="13">Identity Profiles</text>
   <text x="32" y="202" fill="#475569" font-size="13">Access Profiles</text>
-  <rect x="12" y="222" width="180" height="34" fill="#e0e7ff"/>
-  <rect x="12" y="222" width="4" height="34" fill="#2563eb"/>
+  <rect x="12" y="222" width="180" height="34" fill="#fce7f3"/>
+  <rect x="12" y="222" width="4" height="34" fill="#db2777"/>
   <text x="32" y="244" fill="#1e3a8a" font-size="13" font-weight="bold">Lifecycle States</text>
   <text x="32" y="278" fill="#475569" font-size="13">Workflows</text>
   <text x="32" y="314" fill="#475569" font-size="13">Sources</text>
