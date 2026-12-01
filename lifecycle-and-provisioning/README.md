@@ -23,7 +23,7 @@ Rather than wait on tenant access, I designed this project the way I'd approach 
 - [`architecture.md`](./architecture.md) — component architecture and process diagrams
 - [`design/`](./design) — detailed design docs per component
 - [`artifacts/`](./artifacts) — illustrative configuration artifacts (identity profile, access profile, lifecycle states, workflow definition)
-- [`mockups/`](./mockups) — simulated UI screens visualizing the design (see below)
+- Simulated UI mockups live at the repo root (see below)
 
 > **Note:** files under `artifacts/` are representative configuration designs written to match ISC's object model, for planning and review purposes — they are not exports from a live tenant.
 
@@ -33,8 +33,8 @@ These are mockups built to visualize the design above — **not screenshots of a
 
 | Identity Profile | Access Profiles |
 |---|---|
-| ![Identity Profile mockup](./mockups/identity-profile-mockup.svg) | ![Access Profiles mockup](./mockups/access-profiles-mockup.svg) |
+| ![Identity Profile mockup](../identity-profile-mockup.svg) | ![Access Profiles mockup](../access-profiles-mockup.svg) |
 
 | Lifecycle States | Workflow Canvas (Joiner) |
 |---|---|
-| ![Lifecycle States mockup](./mockups/lifecycle-states-mockup.svg) | ![Workflow builder mockup](./mockups/workflow-builder-mockup.svg) |
+| ![Lifecycle States mockup](../lifecycle-states-mockup.svg) | ![Workflow builder mockup](../workflow-builder-mockup.svg) |

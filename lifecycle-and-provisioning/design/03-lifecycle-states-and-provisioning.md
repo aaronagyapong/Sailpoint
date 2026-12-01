@@ -1,6 +1,6 @@
 # Lifecycle States & Provisioning Rules
 
-![Lifecycle States mockup](../mockups/lifecycle-states-mockup.svg)
+![Lifecycle States mockup](../../lifecycle-states-mockup.svg)
 *Simulated UI — illustrative mockup, not a live tenant screenshot.*
 
 ## States

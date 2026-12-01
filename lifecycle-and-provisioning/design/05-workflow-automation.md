@@ -1,6 +1,6 @@
 # Workflow Automation
 
-![Workflow builder mockup](../mockups/workflow-builder-mockup.svg)
+![Workflow builder mockup](../../workflow-builder-mockup.svg)
 *Simulated UI — illustrative mockup, not a live tenant screenshot.*
 
 Three workflows cover the Joiner/Mover/Leaver cases designed above. All three are triggered off identity-attribute changes rather than run on a fixed schedule, so provisioning reacts the same day the underlying HR change lands instead of on the next batch run.

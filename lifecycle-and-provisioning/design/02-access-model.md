@@ -1,6 +1,6 @@
 # Access Model
 
-![Access Profiles mockup](../mockups/access-profiles-mockup.svg)
+![Access Profiles mockup](../../access-profiles-mockup.svg)
 *Simulated UI — illustrative mockup, not a live tenant screenshot.*
 
 ## Layering
