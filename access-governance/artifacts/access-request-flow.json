@@ -1,0 +1,29 @@
+{
+  "_comment": "Illustrative access request design — see design/02-access-request-and-approval.md. Not exported from a live tenant.",
+  "requestId": "REQ-00417",
+  "requestedFor": {
+    "identity": "Jason Stewart",
+    "employeeId": "E-10492",
+    "department": "IT"
+  },
+  "item": {
+    "accessProfile": "Help Desk Administrator (scoped: Finance and Accounting)",
+    "justification": "Covering scoped Help Desk Administrator duties while teammate is on leave",
+    "requestedEndDate": "+30d"
+  },
+  "approvalChain": [
+    { "step": 1, "approver": "manager.it@ardentlab.local", "role": "manager", "decision": "approved" },
+    { "step": 2, "approver": "it-security@ardentlab.local", "role": "roleOwner", "decision": "approved" }
+  ],
+  "sodCheck": {
+    "policy": "FIN-ADMIN-001",
+    "result": "pass",
+    "reason": "requestor holds no 'AD - Finance and Accounting' access"
+  },
+  "provisioning": {
+    "status": "granted",
+    "expiresAt": "requestedEndDate",
+    "autoRevokeOnExpiry": true
+  },
+  "auditEventType": "access_request_granted_time_boxed"
+}

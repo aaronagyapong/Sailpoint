@@ -1,0 +1,62 @@
+<svg viewBox="0 0 900 620" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <filter id="shadow4" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="620" fill="#f8fafc"/>
+  <rect x="12" y="12" width="876" height="596" rx="10" fill="#ffffff" filter="url(#shadow4)"/>
+
+  <!-- Top bar -->
+  <rect x="12" y="12" width="876" height="52" rx="10" fill="#0f1b33"/>
+  <rect x="12" y="44" width="876" height="20" fill="#0f1b33"/>
+  <text x="34" y="44" fill="#ffffff" font-size="16" font-weight="bold">Identity Security Cloud</text>
+  <rect x="742" y="24" width="122" height="22" rx="11" fill="#fde68a"/>
+  <text x="803" y="39" fill="#78350f" font-size="11" font-weight="bold" text-anchor="middle">SIMULATED UI</text>
+
+  <!-- Sidebar -->
+  <rect x="12" y="64" width="180" height="544" fill="#f1f5f9"/>
+  <text x="32" y="98" fill="#94a3b8" font-size="11" font-weight="bold">ADMINISTRATION</text>
+  <text x="32" y="130" fill="#475569" font-size="13">Identities</text>
+  <text x="32" y="166" fill="#475569" font-size="13">Access Profiles</text>
+  <text x="32" y="202" fill="#475569" font-size="13">Access Requests</text>
+  <rect x="12" y="222" width="180" height="34" fill="#fce7f3"/>
+  <rect x="12" y="222" width="4" height="34" fill="#db2777"/>
+  <text x="32" y="244" fill="#9d174d" font-size="13" font-weight="bold">Certifications</text>
+  <text x="32" y="278" fill="#475569" font-size="13">Workflows</text>
+  <text x="32" y="314" fill="#475569" font-size="13">Sources</text>
+
+  <!-- Main content -->
+  <text x="220" y="104" fill="#0f172a" font-size="20" font-weight="bold">CERT-2026Q1-SCHEDULED</text>
+  <text x="220" y="128" fill="#64748b" font-size="13">Quarterly manager review &#183; 1 of 1 item reviewed</text>
+
+  <rect x="700" y="90" width="160" height="12" rx="6" fill="#e2e8f0"/>
+  <rect x="700" y="90" width="160" height="12" rx="6" fill="#db2777"/>
+  <text x="780" y="118" fill="#64748b" font-size="11" text-anchor="middle">100% complete</text>
+
+  <!-- Table header -->
+  <rect x="220" y="156" width="640" height="34" fill="#f8fafc"/>
+  <line x1="220" y1="190" x2="860" y2="190" stroke="#e2e8f0"/>
+  <text x="236" y="177" fill="#334155" font-size="12" font-weight="bold">IDENTITY</text>
+  <text x="440" y="177" fill="#334155" font-size="12" font-weight="bold">ACCESS PROFILE</text>
+  <text x="660" y="177" fill="#334155" font-size="12" font-weight="bold">GRANTED VIA</text>
+  <text x="790" y="177" fill="#334155" font-size="12" font-weight="bold">DECISION</text>
+
+  <!-- Row 1: John Peterson certified -->
+  <text x="236" y="216" fill="#1e293b" font-size="13" font-weight="bold">John Peterson</text>
+  <text x="236" y="234" fill="#94a3b8" font-size="11">E-20156 &#183; reviewer: manager.finance@ardentlab.local</text>
+  <text x="440" y="222" fill="#475569" font-size="12">AD - Finance and Accounting</text>
+  <text x="660" y="222" fill="#475569" font-size="12">Mover workflow</text>
+  <rect x="790" y="208" width="70" height="22" rx="11" fill="#dcfce7"/>
+  <text x="825" y="223" fill="#166534" font-size="11" font-weight="bold" text-anchor="middle">Certified</text>
+  <line x1="220" y1="254" x2="860" y2="254" stroke="#f1f5f9"/>
+
+  <!-- Out-of-cycle banner -->
+  <rect x="220" y="290" width="640" height="70" rx="8" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="236" y="314" fill="#9a3412" font-size="12" font-weight="bold">Out-of-cycle campaign triggered &#8212; CERT-2026-OUTLIER-001</text>
+  <text x="236" y="332" fill="#9a3412" font-size="11">Unmodeled entitlement "ERP App - Admin Console" flagged by role mining</text>
+  <text x="236" y="348" fill="#9a3412" font-size="11">Escalates to IT Security if not reviewed within 5 business days &#8212; decision pending</text>
+
+  <text x="220" y="592" fill="#94a3b8" font-size="11">Simulated UI — illustrative mockup, not a live tenant screenshot.</text>
+</svg>

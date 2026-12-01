@@ -1,0 +1,43 @@
+{
+  "_comment": "Illustrative SoD policy design — see design/03-separation-of-duties-policy.md. Not exported from a live tenant.",
+  "policyId": "FIN-ADMIN-001",
+  "name": "Finance operational access vs. Finance admin-role control",
+  "type": "SeparationOfDuties",
+  "conflictingEntitlements": [
+    "AD - Finance and Accounting",
+    "Help Desk Administrator (scoped: Finance and Accounting)"
+  ],
+  "enforcement": {
+    "preventive": "evaluated on every access request and Mover role re-evaluation",
+    "detective": "re-evaluated on every certification campaign"
+  },
+  "onViolation": {
+    "action": "block_pending_sign_off",
+    "approver": "IT Security",
+    "requiresDocumentedRiskAcceptance": true
+  },
+  "scenarios": [
+    {
+      "identity": "Jason Stewart",
+      "employeeId": "E-10492",
+      "currentAccess": ["AD - IT Administrators & Developers"],
+      "result": "pass",
+      "reason": "no Finance and Accounting access held"
+    },
+    {
+      "identity": "John Peterson",
+      "employeeId": "E-20156",
+      "currentAccess": ["AD - Finance and Accounting"],
+      "hypotheticalAddition": "Help Desk Administrator (scoped: Finance and Accounting)",
+      "result": "blocked",
+      "reason": "would create the conflicting combination; held for IT Security risk-acceptance sign-off"
+    },
+    {
+      "identity": "Michael Fowler",
+      "employeeId": "E-30788",
+      "currentAccess": ["AD - Administrators and User", "Help Desk Administrator (scoped: Finance and Accounting)"],
+      "result": "pass",
+      "reason": "holds the scoped admin role but not 'AD - Finance and Accounting'"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+<svg viewBox="0 0 900 620" xmlns="http://www.w3.org/2000/svg" font-family="Arial, Helvetica, sans-serif">
+  <defs>
+    <filter id="shadow3" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="620" fill="#f8fafc"/>
+  <rect x="12" y="12" width="876" height="596" rx="10" fill="#ffffff" filter="url(#shadow3)"/>
+
+  <!-- Top bar -->
+  <rect x="12" y="12" width="876" height="52" rx="10" fill="#0f1b33"/>
+  <rect x="12" y="44" width="876" height="20" fill="#0f1b33"/>
+  <text x="34" y="44" fill="#ffffff" font-size="16" font-weight="bold">Identity Security Cloud</text>
+  <rect x="742" y="24" width="122" height="22" rx="11" fill="#fde68a"/>
+  <text x="803" y="39" fill="#78350f" font-size="11" font-weight="bold" text-anchor="middle">SIMULATED UI</text>
+
+  <!-- Sidebar -->
+  <rect x="12" y="64" width="180" height="544" fill="#f1f5f9"/>
+  <text x="32" y="98" fill="#94a3b8" font-size="11" font-weight="bold">ADMINISTRATION</text>
+  <text x="32" y="130" fill="#475569" font-size="13">Identities</text>
+  <text x="32" y="166" fill="#475569" font-size="13">Access Profiles</text>
+  <rect x="12" y="186" width="180" height="34" fill="#fce7f3"/>
+  <rect x="12" y="186" width="4" height="34" fill="#db2777"/>
+  <text x="32" y="208" fill="#9d174d" font-size="13" font-weight="bold">Access Requests</text>
+  <text x="32" y="242" fill="#475569" font-size="13">Lifecycle States</text>
+  <text x="32" y="278" fill="#475569" font-size="13">Workflows</text>
+  <text x="32" y="314" fill="#475569" font-size="13">Sources</text>
+
+  <!-- Main content -->
+  <text x="220" y="104" fill="#0f172a" font-size="20" font-weight="bold">Access Request REQ-00417</text>
+  <text x="220" y="128" fill="#64748b" font-size="13">Requested by Jason Stewart (E-10492) &#183; IT</text>
+
+  <rect x="220" y="150" width="640" height="56" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="236" y="172" fill="#334155" font-size="12" font-weight="bold">Help Desk Administrator (scoped: Finance and Accounting)</text>
+  <text x="236" y="190" fill="#64748b" font-size="11">Covering scoped duties while teammate is on leave &#183; expires in 30 days</text>
+
+  <text x="220" y="236" fill="#334155" font-size="12" font-weight="bold">APPROVAL CHAIN</text>
+
+  <!-- Step 1: manager approved -->
+  <circle cx="240" cy="266" r="14" fill="#16a34a"/>
+  <text x="240" y="271" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">&#10003;</text>
+  <text x="264" y="262" fill="#1e293b" font-size="13" font-weight="bold">Manager &#8212; manager.it@ardentlab.local</text>
+  <text x="264" y="280" fill="#16a34a" font-size="12" font-weight="bold">Approved</text>
+
+  <line x1="240" y1="280" x2="240" y2="320" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Step 2: role owner approved -->
+  <circle cx="240" cy="334" r="14" fill="#16a34a"/>
+  <text x="240" y="339" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">&#10003;</text>
+  <text x="264" y="330" fill="#1e293b" font-size="13" font-weight="bold">Role Owner &#8212; IT Security</text>
+  <text x="264" y="348" fill="#16a34a" font-size="12" font-weight="bold">Approved</text>
+
+  <line x1="240" y1="348" x2="240" y2="388" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Step 3: SoD check -->
+  <circle cx="240" cy="402" r="14" fill="#16a34a"/>
+  <text x="240" y="407" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">&#10003;</text>
+  <text x="264" y="398" fill="#1e293b" font-size="13" font-weight="bold">SoD Policy Check &#8212; FIN-ADMIN-001</text>
+  <text x="264" y="416" fill="#16a34a" font-size="12" font-weight="bold">Pass &#8212; no conflicting Finance access held</text>
+
+  <rect x="620" y="150" width="240" height="56" rx="8" fill="#dcfce7"/>
+  <text x="740" y="174" fill="#166534" font-size="13" font-weight="bold" text-anchor="middle">Status: Granted</text>
+  <text x="740" y="192" fill="#166534" font-size="11" text-anchor="middle">Auto-revokes on expiry</text>
+
+  <text x="220" y="592" fill="#94a3b8" font-size="11">Simulated UI — illustrative mockup, not a live tenant screenshot.</text>
+</svg>

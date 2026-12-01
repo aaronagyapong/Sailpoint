@@ -1,0 +1,40 @@
+{
+  "_comment": "Illustrative certification campaign design — see design/04-certification-campaigns.md. Not exported from a live tenant.",
+  "campaigns": [
+    {
+      "campaignId": "CERT-2026Q1-SCHEDULED",
+      "type": "scheduled_quarterly",
+      "scope": "all_active_identities",
+      "items": [
+        {
+          "identity": "John Peterson",
+          "employeeId": "E-20156",
+          "reviewer": "manager.finance@ardentlab.local",
+          "accessProfile": "AD - Finance and Accounting",
+          "grantedVia": "mover_workflow",
+          "decision": "certified",
+          "notes": "access granted 90 days ago via department transfer; still appropriate"
+        }
+      ]
+    },
+    {
+      "campaignId": "CERT-2026-OUTLIER-001",
+      "type": "triggered_out_of_cycle",
+      "triggeredBy": "role_mining_outlier",
+      "scope": "single_identity",
+      "items": [
+        {
+          "identity": "unmodeled-outlier-holder",
+          "reviewer": "manager (identity-specific)",
+          "entitlement": "ERP App - Admin Console",
+          "flaggedBy": "role mining pass, see ../design/01-role-catalog-and-mining.md",
+          "decision": "pending",
+          "remediationTracking": {
+            "escalateAfterBusinessDays": 5,
+            "escalateTo": "IT Security"
+          }
+        }
+      ]
+    }
+  ]
+}
