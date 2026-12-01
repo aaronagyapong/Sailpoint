@@ -21,5 +21,12 @@
   "errorHandling": {
     "retry": { "maxAttempts": 3, "backoff": "exponential" },
     "onFailureAfterRetries": "raiseExceptionItem(assignedTo='IT Security')"
+  },
+  "workedExample": {
+    "identity": "John Peterson",
+    "employeeId": "E-20156",
+    "departmentChange": "Engineering -> Finance and Accounting",
+    "additions": ["AD - Finance and Accounting"],
+    "removals": ["AD - Engineering-Apps"]
   }
 }

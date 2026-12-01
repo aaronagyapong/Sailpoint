@@ -10,7 +10,6 @@
   "steps": [
     { "step": "resolveBirthrightAccessProfiles", "input": "jobTitle, department" },
     { "step": "provisionAccount", "target": "ActiveDirectory", "includesGroups": true },
-    { "step": "provisionAccount", "target": "Epic", "condition": "role requires clinical access" },
     { "step": "scimCreateAccount", "target": "DownstreamSaaSApp" },
     { "step": "sendEmail", "template": "welcome_and_access_summary", "to": "newHire" },
     { "step": "sendNotification", "template": "provisioning_complete", "to": "manager" }
@@ -18,5 +17,11 @@
   "errorHandling": {
     "retry": { "maxAttempts": 3, "backoff": "exponential" },
     "onFailureAfterRetries": "raiseExceptionItem(assignedTo='IT Security')"
+  },
+  "workedExample": {
+    "identity": "Jason Stewart",
+    "employeeId": "E-10492",
+    "department": "IT",
+    "resolvedAccessProfile": "AD - IT Administrators & Developers"
   }
 }

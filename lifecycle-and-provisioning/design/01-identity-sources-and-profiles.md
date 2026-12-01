@@ -9,8 +9,7 @@
 |---|---|---|
 | HRMS | Authoritative | System of record for identity attributes and employment status |
 | Active Directory | Non-authoritative | Target for provisioning; also a correlation target for existing accounts |
-| Epic | Non-authoritative | Target for clinical access provisioning (security templates) |
-| Downstream SaaS app | Non-authoritative | Target for SCIM-based provisioning |
+| Downstream SaaS app | Non-authoritative | Target for SCIM-based provisioning (ERP / ticketing-style app) |
 
 Only the HRMS is authoritative — it is the sole source allowed to create and update identity attributes. All other sources are aggregated for account correlation and provisioning, not identity truth.
 
@@ -30,9 +29,15 @@ The identity profile maps raw HRMS source fields to normalized identity attribut
 | hireDate / terminationDate | `HireDate` / `TerminationDate` | Drive Prehire → Active and Active → Terminated transitions |
 | employmentStatus | `EmploymentStatus` | Drives the lifecycle state attribute directly |
 
+**Example mapped identity** (same cast as the [Okta](https://github.com/aaronagyapong/OKTA-IAM-Portfolio) and [Entra](https://github.com/aaronagyapong/Entra-ID-Portfolio) labs — see the lab [README](../README.md#cast)):
+
+| employeeId | firstName | lastName | department | jobTitle |
+|---|---|---|---|---|
+| E-10492 | Jason | Stewart | IT | IT Engineer |
+
 ## Correlation
 
-Accounts discovered in non-authoritative sources (AD, Epic, the SaaS app) are correlated back to an identity using `employeeId` where the target system stores it (e.g. an AD `employeeID` attribute), falling back to normalized email match where it doesn't. Accounts that fail to correlate are flagged as **uncorrelated/orphaned** (see `04-deprovisioning-edge-cases.md`) rather than silently linked on a weaker match.
+Accounts discovered in non-authoritative sources (AD, the SaaS app) are correlated back to an identity using `employeeId` where the target system stores it (e.g. an AD `employeeID` attribute), falling back to normalized email match where it doesn't. Accounts that fail to correlate are flagged as **uncorrelated/orphaned** (see `04-deprovisioning-edge-cases.md`) rather than silently linked on a weaker match.
 
 ## Attribute transforms
 

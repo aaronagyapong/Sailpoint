@@ -18,6 +18,16 @@ Rather than wait on tenant access, I designed this project the way I'd approach 
 - Deprovisioning edge cases
 - Workflow automation
 
+## Cast
+
+Worked examples throughout this lab use the same fictional identities as the [OKTA-IAM-Portfolio](https://github.com/aaronagyapong/OKTA-IAM-Portfolio) labs, so the JML scenarios below read as the same people moving through a different platform rather than a new unrelated cast:
+
+| Identity | Employee ID | Department | Role |
+|---|---|---|---|
+| Jason Stewart | E-10492 | IT | Joiner example — IT Administrators & Developers |
+| John Peterson | E-20156 | Engineering → Finance and Accounting | Mover example — department transfer |
+| Michael Fowler | E-30788 | Administrators and User | Leaver example — scoped admin, offboarding |
+
 ## Contents
 
 - [`architecture.md`](./architecture.md) — component architecture and process diagrams

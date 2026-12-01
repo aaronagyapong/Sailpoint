@@ -17,14 +17,14 @@ State is computed from `employmentStatus`, `hireDate`, and `terminationDate` tog
 
 ## Provisioning rules by transition
 
-| Transition | Trigger | Provisioning action |
-|---|---|---|
-| Joiner: Prehire → Active | `hireDate` reached | Enable/create accounts, assign birthright access profiles, run Joiner workflow |
-| Mover: Active → Active (attribute change) | `department` or `jobTitle` changed | Re-evaluate role assignment, diff against current access, provision additions, schedule removals |
-| Leaver (temporary): Active → LOA | `employmentStatus` = LOA | Disable accounts, do **not** remove access profiles |
-| Return: LOA → Active | `employmentStatus` = Active again | Re-enable accounts, re-validate access is still appropriate |
-| Leaver (permanent): Active/LOA → Terminated | `terminationDate` reached | Disable accounts immediately, remove non-retained access, schedule deletion |
-| Rehire: Terminated → Active | New `hireDate` on same `employeeId` | Reactivate historical identity, re-run Joiner logic against *current* job/department (not the old one) |
+| Transition | Trigger | Provisioning action | Worked example |
+|---|---|---|---|
+| Joiner: Prehire → Active | `hireDate` reached | Enable/create accounts, assign birthright access profiles, run Joiner workflow | **Jason Stewart** (E-10492) hired into IT — gets AD "IT Administrators & Developers" the day `hireDate` is reached |
+| Mover: Active → Active (attribute change) | `department` or `jobTitle` changed | Re-evaluate role assignment, diff against current access, provision additions, schedule removals | **John Peterson** (E-20156) transfers Engineering → Finance and Accounting — gains the Finance and Accounting access profile, loses Engineering-Apps |
+| Leaver (temporary): Active → LOA | `employmentStatus` = LOA | Disable accounts, do **not** remove access profiles | Identity on leave keeps its access profile assignments disabled, not revoked, pending return |
+| Return: LOA → Active | `employmentStatus` = Active again | Re-enable accounts, re-validate access is still appropriate | — |
+| Leaver (permanent): Active/LOA → Terminated | `terminationDate` reached | Disable accounts immediately, remove non-retained access, schedule deletion | **Michael Fowler** (E-30788) leaves Administrators and User — scoped Help Desk Administrator rights are revoked immediately, account deleted after 30 days |
+| Rehire: Terminated → Active | New `hireDate` on same `employeeId` | Reactivate historical identity, re-run Joiner logic against *current* job/department (not the old one) | If Jason Stewart were rehired into Finance and Accounting instead of IT, provisioning follows the *new* department, not his original IT access |
 
 ## Why Mover is the trickiest rule
 

@@ -14,21 +14,24 @@ Entitlement  →  Access Profile  →  Role
                                           function)
 ```
 
-- **Entitlements** are the raw, discovered permissions in a source (an AD security group, an Epic security template, a SaaS app permission).
-- **Access profiles** bundle entitlements *within a single source* into something that represents one coherent piece of access — e.g. "Epic — RN Clinical Access" bundles the Epic templates a registered nurse needs.
-- **Roles** bundle access profiles *across sources* into something that represents a job function — e.g. a "Registered Nurse" role bundles the Epic clinical access profile, the AD nursing security-group access profile, and the scheduling-app access profile.
+- **Entitlements** are the raw, discovered permissions in a source (an AD security group, a SaaS app permission).
+- **Access profiles** bundle entitlements *within a single source* into something that represents one coherent piece of access — e.g. "AD — IT Administrators & Developers" bundles the AD group membership an IT engineer needs.
+- **Roles** bundle access profiles *across sources* into something that represents a job function — e.g. an "IT Engineer" role bundles the AD access profile below with whatever ticketing/remote-support app access the job also needs.
 
 ## Example role composition
 
-| Role | Access profiles included |
-|---|---|
-| Registered Nurse | Epic — RN Clinical Access · AD — Nursing Staff Group · Scheduling App — Clinical Staff |
-| IT Help Desk Analyst | AD — Help Desk Tier 1 Group · Ticketing App — Analyst · Remote Support Tool — Standard |
+Reusing the same groups as the [Okta Group Access Management lab](https://github.com/aaronagyapong/OKTA-IAM-Portfolio/blob/main/Group%20Access%20Management%20-Okta.md), so the same business-aligned groups show up as ISC access profiles here instead of Okta groups:
+
+| Role | Example identity | Access profiles included |
+|---|---|---|
+| IT Engineer | Jason Stewart (E-10492, department: IT) | AD — IT Administrators & Developers · Workflow Automation Tool — Standard |
+| Finance & Accounting Analyst | John Peterson (E-20156, department: Finance and Accounting) | AD — Finance and Accounting · ERP App — Analyst |
+| IAM Administrator (scoped) | Michael Fowler (E-30788, department: Administrators and User) | AD — Administrators and User · Help Desk Administrator (scoped to Finance and Accounting) |
 
 ## Birthright vs. requestable
 
 - **Birthright access profiles** are auto-assigned the moment an identity's `jobTitle`/`department` maps to them (no request needed) — this is what the Joiner workflow grants on day one.
-- **Requestable access profiles** sit outside the birthright set and require an access request + approval (typically manager, sometimes a secondary app owner for sensitive entitlements like elevated Epic templates).
+- **Requestable access profiles** sit outside the birthright set and require an access request + approval (typically manager, sometimes a secondary app owner for sensitive entitlements — e.g. Michael Fowler's scoped Help Desk Administrator rights over Finance and Accounting are requestable, not birthright, mirroring how that same admin-role delegation was deliberately scoped rather than org-wide in the Okta lab).
 
 ## Role assignment is derived, not static
 

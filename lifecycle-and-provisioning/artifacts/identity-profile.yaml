@@ -25,8 +25,6 @@ identityProfile:
     - targetSource: "Active Directory"
       matchOn: "employeeId -> employeeID"
       fallback: "email -> mail (normalized, case-insensitive)"
-    - targetSource: "Epic"
-      matchOn: "employeeId -> EMP_ID"
     - targetSource: "Downstream SaaS App"
       matchOn: "email -> userName (SCIM)"
   lifecycleStateSource:
@@ -35,3 +33,13 @@ identityProfile:
       - "hireDate"
       - "terminationDate"
     note: "Computed by the lifecycle state engine, not copied directly from a single field."
+
+# Example mapped identity, reusing the same fictional cast as the Okta and
+# Entra labs (github.com/aaronagyapong/OKTA-IAM-Portfolio,
+# github.com/aaronagyapong/Entra-ID-Portfolio):
+exampleIdentity:
+  employeeId: "E-10492"
+  firstName: "Jason"
+  lastName: "Stewart"
+  department: "IT"
+  jobTitle: "IT Engineer"

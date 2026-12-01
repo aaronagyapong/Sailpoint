@@ -1,35 +1,47 @@
 [
   {
-    "_comment": "Illustrative access profile design — see design/02-access-model.md. Not exported from a live tenant.",
-    "name": "Epic - RN Clinical Access",
-    "description": "Birthright clinical access for the Registered Nurse job code: Epic security templates for patient charting and medication administration.",
-    "source": "Epic",
-    "entitlements": [
-      "EPIC_TEMPLATE_RN_CLINICAL",
-      "EPIC_TEMPLATE_MED_ADMIN"
-    ],
-    "requestable": false,
-    "owner": "Clinical Informatics"
-  },
-  {
-    "name": "AD - Nursing Staff Group",
-    "description": "Birthright Active Directory group membership for nursing staff (shared drives, nursing intranet, scheduling SSO).",
+    "_comment": "Illustrative access profile design — see design/02-access-model.md. Not exported from a live tenant. Group names reused from the Okta Group Access Management lab (github.com/aaronagyapong/OKTA-IAM-Portfolio) for a consistent fictional cast across platforms.",
+    "name": "AD - IT Administrators & Developers",
+    "description": "Birthright AD group membership for IT engineering staff.",
     "source": "Active Directory",
     "entitlements": [
-      "GRP-Nursing-Staff",
-      "GRP-Clinical-Intranet"
+      "GRP-IT-Administrators-Developers"
     ],
     "requestable": false,
-    "owner": "IT Identity Team"
+    "owner": "IT Identity Team",
+    "exampleAssignee": "Jason Stewart (E-10492, department: IT)"
   },
   {
-    "name": "Epic - Elevated Clinical Admin",
-    "description": "Elevated Epic access for charge nurses and clinical leads. Not birthright — requires manager + app-owner approval.",
-    "source": "Epic",
+    "name": "AD - Finance and Accounting",
+    "description": "Birthright AD group membership for the Finance and Accounting team.",
+    "source": "Active Directory",
     "entitlements": [
-      "EPIC_TEMPLATE_CHARGE_NURSE_ADMIN"
+      "GRP-Finance-and-Accounting"
+    ],
+    "requestable": false,
+    "owner": "Finance App Owner",
+    "exampleAssignee": "John Peterson (E-20156, department: Finance and Accounting)"
+  },
+  {
+    "name": "AD - Administrators and User",
+    "description": "Birthright AD group membership for privileged/admin staff; distinct from the scoped admin role below.",
+    "source": "Active Directory",
+    "entitlements": [
+      "GRP-Administrators-and-User"
+    ],
+    "requestable": false,
+    "owner": "IT Identity Team",
+    "exampleAssignee": "Michael Fowler (E-30788, department: Administrators and User)"
+  },
+  {
+    "name": "Help Desk Administrator (scoped: Finance and Accounting)",
+    "description": "Scoped admin role granting Help Desk Administrator rights limited to the Finance and Accounting group's members — not org-wide. Not birthright; requires manager + app-owner approval.",
+    "source": "Identity Security Cloud (admin role delegation)",
+    "entitlements": [
+      "ROLE-HelpDeskAdmin-Scoped-FinanceAndAccounting"
     ],
     "requestable": true,
-    "owner": "Clinical Informatics"
+    "owner": "IT Security",
+    "exampleAssignee": "Michael Fowler (E-30788, department: Administrators and User)"
   }
 ]

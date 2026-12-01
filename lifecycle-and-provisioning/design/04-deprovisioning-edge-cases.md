@@ -4,8 +4,8 @@ Straightforward terminations are easy to get right. These are the cases that act
 
 ## 1. Termination for cause vs. standard termination
 
-- **Standard termination:** disable accounts immediately on the termination date, delete after a 30-day retention window (covers final payroll/benefits processing that may still need account references).
-- **Termination for cause:** disable *and* revoke sessions/tokens immediately, skip the retention window where policy allows, notify IT security directly rather than through the standard Leaver notification. This needs its own HR flag — it cannot be inferred from `terminationDate` alone.
+- **Standard termination:** disable accounts immediately on the termination date, delete after a 30-day retention window (covers final payroll/benefits processing that may still need account references). This is Michael Fowler's (E-30788) path when he leaves Administrators and User.
+- **Termination for cause:** disable *and* revoke sessions/tokens immediately, skip the retention window where policy allows, notify IT security directly rather than through the standard Leaver notification. This needs its own HR flag — it cannot be inferred from `terminationDate` alone. Given Michael Fowler holds scoped admin rights, his termination path is exactly the case where that flag matters most — a standard 30-day-delayed deletion would leave an ex-admin's scoped Help Desk Administrator role technically revoked but the account itself still sitting active-adjacent for a month.
 
 ## 2. Leave of absence exceeding the policy window
 
@@ -16,6 +16,8 @@ LOA disables accounts but intentionally preserves access profile assignments, on
 Two failure modes to avoid:
 - **Treating a rehire as a brand-new identity** — loses certification/audit history and risks re-creating duplicate accounts the old ones were never cleaned up from.
 - **Reactivating the old identity but re-granting the old access** — the rehire should run through the *current* Joiner logic against their new job/department, not a replay of what they had before.
+
+Example: if John Peterson (E-20156) left Finance and Accounting and was rehired a year later into Engineering, the correct behavior reactivates his original identity record (preserving his E-20156 history) but provisions Engineering access from scratch — not a restoration of his old Finance and Accounting group membership.
 
 ## 4. Orphaned / uncorrelated accounts
 

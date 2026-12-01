@@ -8,7 +8,6 @@
   },
   "steps": [
     { "step": "disableAccount", "target": "ActiveDirectory" },
-    { "step": "disableAccount", "target": "Epic" },
     { "step": "scimDisableAccount", "target": "DownstreamSaaSApp" },
     { "step": "removeAccessProfiles", "scope": "non-retained" },
     {
@@ -23,5 +22,11 @@
   "errorHandling": {
     "retry": { "maxAttempts": 3, "backoff": "exponential" },
     "onFailureAfterRetries": "raiseExceptionItem(assignedTo='IT Security')"
+  },
+  "workedExample": {
+    "identity": "Michael Fowler",
+    "employeeId": "E-30788",
+    "department": "Administrators and User",
+    "revokedRoles": ["AD - Administrators and User", "Help Desk Administrator (scoped: Finance and Accounting)"]
   }
 }
