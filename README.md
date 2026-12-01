@@ -12,10 +12,14 @@ More projects will be added as hands-on tenant access becomes available (current
 
 Mockups visualizing the lifecycle & provisioning design — not screenshots of a live tenant (see the project's README for why).
 
-| Identity Profile | Access Profiles |
-|---|---|
-| ![Identity Profile mockup](./identity-profile-mockup.svg) | ![Access Profiles mockup](./access-profiles-mockup.svg) |
+**Identity Profile**
+![Identity Profile mockup](./identity-profile-mockup.svg)
 
-| Lifecycle States | Workflow Canvas (Joiner) |
-|---|---|
-| ![Lifecycle States mockup](./lifecycle-states-mockup.svg) | ![Workflow builder mockup](./workflow-builder-mockup.svg) |
+**Access Profiles**
+![Access Profiles mockup](./access-profiles-mockup.svg)
+
+**Lifecycle States**
+![Lifecycle States mockup](./lifecycle-states-mockup.svg)
+
+**Workflow Canvas (Joiner)**
+![Workflow builder mockup](./workflow-builder-mockup.svg)

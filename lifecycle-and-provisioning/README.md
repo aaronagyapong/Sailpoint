@@ -31,10 +31,14 @@ Rather than wait on tenant access, I designed this project the way I'd approach 
 
 These are mockups built to visualize the design above — **not screenshots of a live ISC tenant** (see "Why this is a design-first project"). Each one is labeled "Simulated UI" directly in the image for anyone viewing it out of context.
 
-| Identity Profile | Access Profiles |
-|---|---|
-| ![Identity Profile mockup](../identity-profile-mockup.svg) | ![Access Profiles mockup](../access-profiles-mockup.svg) |
+**Identity Profile**
+![Identity Profile mockup](../identity-profile-mockup.svg)
 
-| Lifecycle States | Workflow Canvas (Joiner) |
-|---|---|
-| ![Lifecycle States mockup](../lifecycle-states-mockup.svg) | ![Workflow builder mockup](../workflow-builder-mockup.svg) |
+**Access Profiles**
+![Access Profiles mockup](../access-profiles-mockup.svg)
+
+**Lifecycle States**
+![Lifecycle States mockup](../lifecycle-states-mockup.svg)
+
+**Workflow Canvas (Joiner)**
+![Workflow builder mockup](../workflow-builder-mockup.svg)
