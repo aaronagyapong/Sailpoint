@@ -70,8 +70,8 @@
   <line x1="220" y1="382" x2="860" y2="382" stroke="#f1f5f9"/>
 
   <!-- Row 4: Help Desk Administrator (scoped) -->
-  <text x="236" y="408" fill="#1e293b" font-size="13" font-weight="bold">Help Desk Administrator (scoped: Finance and Accounting)</text>
-  <text x="236" y="426" fill="#94a3b8" font-size="11">Requestable · example: Michael Fowler — admin role delegation, not org-wide</text>
+  <text x="236" y="408" fill="#1e293b" font-size="13" font-weight="bold">Help Desk Administrator</text>
+  <text x="236" y="426" fill="#94a3b8" font-size="11">Scoped: Finance and Accounting · example: Michael Fowler, admin delegation not org-wide</text>
   <text x="496" y="414" fill="#475569" font-size="13">ISC (admin role)</text>
   <rect x="636" y="400" width="18" height="18" rx="4" fill="#dcfce7"/>
   <text x="662" y="414" fill="#166534" font-size="12">Yes</text>
