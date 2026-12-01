@@ -91,7 +91,7 @@ CAST_SEED = [
         "department": "IT",
         "jobTitle": "IT Engineer",
         "lifecycleState": "Prehire",
-        "managerEmail": "manager.it@ardentlab.local",
+        "managerEmail": "manager.it@aaronslab.local",
     },
     {
         "employeeId": "E-20156",
@@ -100,7 +100,7 @@ CAST_SEED = [
         "department": "Engineering",
         "jobTitle": "Financial Systems Analyst",
         "lifecycleState": "Active",
-        "managerEmail": "manager.finance@ardentlab.local",
+        "managerEmail": "manager.finance@aaronslab.local",
     },
     {
         "employeeId": "E-30788",
@@ -109,7 +109,7 @@ CAST_SEED = [
         "department": "Administrators and User",
         "jobTitle": "IAM Administrator (scoped)",
         "lifecycleState": "Active",
-        "managerEmail": "manager.iam@ardentlab.local",
+        "managerEmail": "manager.iam@aaronslab.local",
     },
 ]
 

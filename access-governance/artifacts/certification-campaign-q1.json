@@ -9,7 +9,7 @@
         {
           "identity": "John Peterson",
           "employeeId": "E-20156",
-          "reviewer": "manager.finance@ardentlab.local",
+          "reviewer": "manager.finance@aaronslab.local",
           "accessProfile": "AD - Finance and Accounting",
           "grantedVia": "mover_workflow",
           "decision": "certified",

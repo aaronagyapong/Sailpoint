@@ -29,7 +29,7 @@ end date instead of standing access.
 1. **Submit** — Jason selects the role from the catalog, enters a business
    justification ("covering scoped Help Desk Administrator duties while
    [teammate] is on leave") and a requested end date.
-2. **Manager approval** — his manager (`manager.it@ardentlab.local`)
+2. **Manager approval** — his manager (`manager.it@aaronslab.local`)
    approves based on the justification.
 3. **Role-owner approval** — IT Security, the role's owner, approves second
    since it's an admin-scoped role, not a standard one.

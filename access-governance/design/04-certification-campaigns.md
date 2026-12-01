@@ -14,7 +14,7 @@
 ## Worked example — John Peterson, scheduled quarterly campaign
 
 Ninety days after John's department transfer (`../../lifecycle-and-provisioning/design/03-lifecycle-states-and-provisioning.md`),
-his new manager (`manager.finance@ardentlab.local`) receives the Q1
+his new manager (`manager.finance@aaronslab.local`) receives the Q1
 campaign with one line item: `AD - Finance and Accounting`, granted via the
 Mover workflow, no changes since. The manager certifies it — the Mover
 workflow's output holds up under independent review, which is exactly what

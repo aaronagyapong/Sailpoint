@@ -12,8 +12,8 @@
     "requestedEndDate": "+30d"
   },
   "approvalChain": [
-    { "step": 1, "approver": "manager.it@ardentlab.local", "role": "manager", "decision": "approved" },
-    { "step": 2, "approver": "it-security@ardentlab.local", "role": "roleOwner", "decision": "approved" }
+    { "step": 1, "approver": "manager.it@aaronslab.local", "role": "manager", "decision": "approved" },
+    { "step": 2, "approver": "it-security@aaronslab.local", "role": "roleOwner", "decision": "approved" }
   ],
   "sodCheck": {
     "policy": "FIN-ADMIN-001",

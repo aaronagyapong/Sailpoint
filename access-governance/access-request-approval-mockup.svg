@@ -40,7 +40,7 @@
   <!-- Step 1: manager approved -->
   <circle cx="240" cy="266" r="14" fill="#16a34a"/>
   <text x="240" y="271" fill="#ffffff" font-size="13" font-weight="bold" text-anchor="middle">&#10003;</text>
-  <text x="264" y="262" fill="#1e293b" font-size="13" font-weight="bold">Manager &#8212; manager.it@ardentlab.local</text>
+  <text x="264" y="262" fill="#1e293b" font-size="13" font-weight="bold">Manager &#8212; manager.it@aaronslab.local</text>
   <text x="264" y="280" fill="#16a34a" font-size="12" font-weight="bold">Approved</text>
 
   <line x1="240" y1="280" x2="240" y2="320" stroke="#cbd5e1" stroke-width="2"/>

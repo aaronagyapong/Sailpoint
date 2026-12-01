@@ -62,7 +62,7 @@ def main() -> None:
 
     # 4. Notify manager + IT security
     print("4/5  Notify manager and IT security")
-    sp.send_notification("termination_processed", to=[identity["managerEmail"], "it-security@ardentlab.local"])
+    sp.send_notification("termination_processed", to=[identity["managerEmail"], "it-security@aaronslab.local"])
 
     # 5. Log audit event
     print("5/5  Log termination_deprovisioning audit event")

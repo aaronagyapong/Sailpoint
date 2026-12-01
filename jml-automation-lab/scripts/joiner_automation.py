@@ -62,7 +62,7 @@ def main() -> None:
 
     # 4. Welcome email
     print("4/5  Send welcome email with access summary")
-    sp.send_email("welcome_and_access_summary", to=f"{identity['firstName'].lower()}.{identity['lastName'].lower()}@ardentlab.local")
+    sp.send_email("welcome_and_access_summary", to=f"{identity['firstName'].lower()}.{identity['lastName'].lower()}@aaronslab.local")
 
     # 5. Notify manager
     print("5/5  Notify manager provisioning is complete")
